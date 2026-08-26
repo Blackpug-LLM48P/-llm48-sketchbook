@@ -68,3 +68,8 @@ GitHub Pages builds from `main` through [the Actions workflow](.github/workflows
 - Concept and original open source: [Matthew Yu](https://github.com/matthewyuart/personalportfolio)
 - Sketches: gpt image 2
 - Built with Claude Code
+
+
+## Fork experiments
+
+- [なっちゃん語録・字幕翻訳ノート](nacchan.html) — A dependency-free Japanese parody converter that turns Standard, Strong, and Hell results into a page-flipping notebook.
